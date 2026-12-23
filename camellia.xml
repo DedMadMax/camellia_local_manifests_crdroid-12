@@ -27,7 +27,7 @@
     <project
         name="DedMadMax/android_vendor_xiaomi_camellia"
         path="vendor/xiaomi/camellia"
-        remote="github"
+        remote="private"
         revision="crdroid-12" />
 
     <!-- MediaTek device sepolicy: our fork with local fixes -->
